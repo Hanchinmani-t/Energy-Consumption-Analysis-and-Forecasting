@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+
+# Office temp files
+~$*.docx
+__review_fix_temp*.docx
+
+# Keep report drafts local
+reports/
+
+# Generated caches
+docs/graphify-out/notebook_code/graphify-out/cache/

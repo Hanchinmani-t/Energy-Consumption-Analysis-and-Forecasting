@@ -1,0 +1,4440 @@
+{
+  "nodes": [
+    {
+      "id": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "label": "Draft_1.py",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "draft_1_rmse",
+      "label": "rmse()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L70"
+    },
+    {
+      "id": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "label": "energy_consumption_analysis.py",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "energy_consumption_analysis_evaluate_split",
+      "label": "evaluate_split()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L492"
+    },
+    {
+      "id": "energy_consumption_analysis_evaluate_trees",
+      "label": "evaluate_trees()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L601"
+    },
+    {
+      "id": "energy_consumption_analysis_plot_split",
+      "label": "plot_split()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L660"
+    },
+    {
+      "id": "energy_consumption_analysis_save_split_graph",
+      "label": "save_split_graph()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L712"
+    },
+    {
+      "id": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "label": "Final_Draft.py",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "final_draft_rmse",
+      "label": "rmse()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L51"
+    },
+    {
+      "id": "final_draft_mape",
+      "label": "mape()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L54"
+    },
+    {
+      "id": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "label": "Production_code_1.py",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "label": "XGBoost_draft.py",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "xgboost_draft_rmse",
+      "label": "rmse()",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L70"
+    },
+    {
+      "id": "d_mini_project_graphify_out_notebook_code_xgvsrf_comp_py",
+      "label": "XGvsRF_Comp.py",
+      "file_type": "code",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGvsRF_Comp.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "concept:energy_consumption_forecasting_project",
+      "label": "Energy Consumption Forecasting Project",
+      "file_type": "document",
+      "source_file": ".",
+      "description": "Mini project corpus for load forecasting."
+    },
+    {
+      "id": "concept:data_ingestion",
+      "label": "Data Ingestion",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:feature_engineering",
+      "label": "Feature Engineering",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:model_training",
+      "label": "Model Training",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:model_comparison",
+      "label": "Model Comparison",
+      "file_type": "document",
+      "source_file": "Result_XGB/xgb_avg_rmse.png"
+    },
+    {
+      "id": "concept:forecast_accuracy",
+      "label": "Forecast Accuracy",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:time_series_trend",
+      "label": "Time Series Trend",
+      "file_type": "document",
+      "source_file": "Result/energy_consumption_trend.png"
+    },
+    {
+      "id": "concept:error_distribution",
+      "label": "Error Distribution",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:rmse_gap",
+      "label": "RMSE Gap",
+      "file_type": "document",
+      "source_file": "Result/rmse_gap.png"
+    },
+    {
+      "id": "concept:generalization_gap",
+      "label": "Generalization Gap",
+      "file_type": "document",
+      "source_file": "Result/rmse_gap.png"
+    },
+    {
+      "id": "concept:best_model_by_rmse",
+      "label": "Best Model by RMSE",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "id": "file:draft_1_ipynb",
+      "label": "Draft_1.ipynb",
+      "file_type": "code",
+      "source_file": "Draft_1.ipynb",
+      "description": "Notebook with 1 code cells; sidecar exported to graphify-out/notebook_code/Draft_1.py."
+    },
+    {
+      "id": "file:graphify_out_notebook_code_draft_1_py",
+      "label": "Draft_1.py",
+      "file_type": "code",
+      "source_file": "graphify-out/notebook_code/Draft_1.py"
+    },
+    {
+      "id": "concept:hourly_energy_consumption_data",
+      "label": "Hourly Energy Consumption Data",
+      "file_type": "document",
+      "source_file": "Result/energy_consumption_trend.png"
+    },
+    {
+      "id": "concept:pjm_load_forecasting",
+      "label": "PJM Load Forecasting",
+      "file_type": "document",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "id": "concept:random_forest_regressor",
+      "label": "Random Forest Regressor",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:lag_features",
+      "label": "Lag Features",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:calendar_features",
+      "label": "Calendar Features",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:train_test_split",
+      "label": "Train Test Split",
+      "file_type": "document",
+      "source_file": "Result/split_90_9.png"
+    },
+    {
+      "id": "concept:rmse",
+      "label": "RMSE",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:python_library_matplotlib",
+      "label": "Python library: matplotlib",
+      "file_type": "document",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "id": "concept:python_library_numpy",
+      "label": "Python library: numpy",
+      "file_type": "document",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "id": "concept:python_library_os",
+      "label": "Python library: os",
+      "file_type": "document",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "id": "concept:python_library_pandas",
+      "label": "Python library: pandas",
+      "file_type": "document",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "id": "concept:python_library_sklearn",
+      "label": "Python library: sklearn",
+      "file_type": "document",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "id": "file:energy_consumption_analysis_ipynb",
+      "label": "energy_consumption_analysis.ipynb",
+      "file_type": "code",
+      "source_file": "energy_consumption_analysis.ipynb",
+      "description": "Notebook with 68 code cells; sidecar exported to graphify-out/notebook_code/energy_consumption_analysis.py."
+    },
+    {
+      "id": "file:graphify_out_notebook_code_energy_consumption_analysis_py",
+      "label": "energy_consumption_analysis.py",
+      "file_type": "code",
+      "source_file": "graphify-out/notebook_code/energy_consumption_analysis.py"
+    },
+    {
+      "id": "concept:linear_regression",
+      "label": "Linear Regression",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:feature_importance",
+      "label": "Feature Importance",
+      "file_type": "document",
+      "source_file": "Final_Result/xgb_feature_importance.png"
+    },
+    {
+      "id": "concept:actual_vs_predicted_load",
+      "label": "Actual vs Predicted Load",
+      "file_type": "document",
+      "source_file": "Result/session4_actual_vs_predicted.png"
+    },
+    {
+      "id": "concept:python_library_matplotlib_pyplot",
+      "label": "Python library: matplotlib.pyplot",
+      "file_type": "document",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "id": "concept:python_library_sklearn_ensemble",
+      "label": "Python library: sklearn.ensemble",
+      "file_type": "document",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "id": "concept:python_library_sklearn_linear_model",
+      "label": "Python library: sklearn.linear_model",
+      "file_type": "document",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "id": "concept:python_library_sklearn_metrics",
+      "label": "Python library: sklearn.metrics",
+      "file_type": "document",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "id": "file:final_draft_ipynb",
+      "label": "Final_Draft.ipynb",
+      "file_type": "code",
+      "source_file": "Final_Draft.ipynb",
+      "description": "Notebook with 4 code cells; sidecar exported to graphify-out/notebook_code/Final_Draft.py."
+    },
+    {
+      "id": "file:graphify_out_notebook_code_final_draft_py",
+      "label": "Final_Draft.py",
+      "file_type": "code",
+      "source_file": "graphify-out/notebook_code/Final_Draft.py"
+    },
+    {
+      "id": "concept:xgboost_regressor",
+      "label": "XGBoost Regressor",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:rolling_features",
+      "label": "Rolling Features",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:mape",
+      "label": "MAPE",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:residual_analysis",
+      "label": "Residual Analysis",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:python_library_xgboost",
+      "label": "Python library: xgboost",
+      "file_type": "document",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "id": "file:production_code_1_ipynb",
+      "label": "Production_code_1.ipynb",
+      "file_type": "code",
+      "source_file": "Production_code_1.ipynb",
+      "description": "Notebook with 1 code cells; sidecar exported to graphify-out/notebook_code/Production_code_1.py."
+    },
+    {
+      "id": "file:graphify_out_notebook_code_production_code_1_py",
+      "label": "Production_code_1.py",
+      "file_type": "code",
+      "source_file": "graphify-out/notebook_code/Production_code_1.py"
+    },
+    {
+      "id": "file:xgboost_draft_ipynb",
+      "label": "XGBoost_draft.ipynb",
+      "file_type": "code",
+      "source_file": "XGBoost_draft.ipynb",
+      "description": "Notebook with 1 code cells; sidecar exported to graphify-out/notebook_code/XGBoost_draft.py."
+    },
+    {
+      "id": "file:graphify_out_notebook_code_xgboost_draft_py",
+      "label": "XGBoost_draft.py",
+      "file_type": "code",
+      "source_file": "graphify-out/notebook_code/XGBoost_draft.py"
+    },
+    {
+      "id": "file:xgvsrf_comp_ipynb",
+      "label": "XGvsRF_Comp.ipynb",
+      "file_type": "code",
+      "source_file": "XGvsRF_Comp.ipynb",
+      "description": "Notebook with 1 code cells; sidecar exported to graphify-out/notebook_code/XGvsRF_Comp.py."
+    },
+    {
+      "id": "file:graphify_out_notebook_code_xgvsrf_comp_py",
+      "label": "XGvsRF_Comp.py",
+      "file_type": "code",
+      "source_file": "graphify-out/notebook_code/XGvsRF_Comp.py"
+    },
+    {
+      "id": "file:dataset_aep_hourly_csv",
+      "label": "AEP_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/AEP_hourly.csv",
+      "description": "Dataset artifact; rows=121,273; columns=Datetime, AEP_MW"
+    },
+    {
+      "id": "concept:load_zone_aep",
+      "label": "Load Zone: AEP",
+      "file_type": "document",
+      "source_file": "Dataset/AEP_hourly.csv"
+    },
+    {
+      "id": "file:dataset_comed_hourly_csv",
+      "label": "COMED_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/COMED_hourly.csv",
+      "description": "Dataset artifact; rows=66,497; columns=Datetime, COMED_MW"
+    },
+    {
+      "id": "concept:load_zone_comed",
+      "label": "Load Zone: COMED",
+      "file_type": "document",
+      "source_file": "Dataset/COMED_hourly.csv"
+    },
+    {
+      "id": "file:dataset_dayton_hourly_csv",
+      "label": "DAYTON_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/DAYTON_hourly.csv",
+      "description": "Dataset artifact; rows=121,275; columns=Datetime, DAYTON_MW"
+    },
+    {
+      "id": "concept:load_zone_dayton",
+      "label": "Load Zone: DAYTON",
+      "file_type": "document",
+      "source_file": "Dataset/DAYTON_hourly.csv"
+    },
+    {
+      "id": "file:dataset_deok_hourly_csv",
+      "label": "DEOK_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/DEOK_hourly.csv",
+      "description": "Dataset artifact; rows=57,739; columns=Datetime, DEOK_MW"
+    },
+    {
+      "id": "concept:load_zone_deok",
+      "label": "Load Zone: DEOK",
+      "file_type": "document",
+      "source_file": "Dataset/DEOK_hourly.csv"
+    },
+    {
+      "id": "file:dataset_dom_hourly_csv",
+      "label": "DOM_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/DOM_hourly.csv",
+      "description": "Dataset artifact; rows=116,189; columns=Datetime, DOM_MW"
+    },
+    {
+      "id": "concept:load_zone_dom",
+      "label": "Load Zone: DOM",
+      "file_type": "document",
+      "source_file": "Dataset/DOM_hourly.csv"
+    },
+    {
+      "id": "file:dataset_duq_hourly_csv",
+      "label": "DUQ_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/DUQ_hourly.csv",
+      "description": "Dataset artifact; rows=119,068; columns=Datetime, DUQ_MW"
+    },
+    {
+      "id": "concept:load_zone_duq",
+      "label": "Load Zone: DUQ",
+      "file_type": "document",
+      "source_file": "Dataset/DUQ_hourly.csv"
+    },
+    {
+      "id": "file:dataset_ekpc_hourly_csv",
+      "label": "EKPC_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/EKPC_hourly.csv",
+      "description": "Dataset artifact; rows=45,334; columns=Datetime, EKPC_MW"
+    },
+    {
+      "id": "concept:load_zone_ekpc",
+      "label": "Load Zone: EKPC",
+      "file_type": "document",
+      "source_file": "Dataset/EKPC_hourly.csv"
+    },
+    {
+      "id": "file:dataset_est_hourly_paruqet",
+      "label": "est_hourly.paruqet",
+      "file_type": "document",
+      "source_file": "Dataset/est_hourly.paruqet",
+      "description": "Dataset artifact."
+    },
+    {
+      "id": "concept:load_zone_est",
+      "label": "Load Zone: EST",
+      "file_type": "document",
+      "source_file": "Dataset/est_hourly.paruqet"
+    },
+    {
+      "id": "file:dataset_fe_hourly_csv",
+      "label": "FE_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/FE_hourly.csv",
+      "description": "Dataset artifact; rows=62,874; columns=Datetime, FE_MW"
+    },
+    {
+      "id": "concept:load_zone_fe",
+      "label": "Load Zone: FE",
+      "file_type": "document",
+      "source_file": "Dataset/FE_hourly.csv"
+    },
+    {
+      "id": "file:dataset_ni_hourly_csv",
+      "label": "NI_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/NI_hourly.csv",
+      "description": "Dataset artifact; rows=58,450; columns=Datetime, NI_MW"
+    },
+    {
+      "id": "concept:load_zone_ni",
+      "label": "Load Zone: NI",
+      "file_type": "document",
+      "source_file": "Dataset/NI_hourly.csv"
+    },
+    {
+      "id": "file:dataset_pjm_hourly_est_csv",
+      "label": "pjm_hourly_est.csv",
+      "file_type": "document",
+      "source_file": "Dataset/pjm_hourly_est.csv",
+      "description": "Dataset artifact; rows=178,262; columns=Datetime, AEP, COMED, DAYTON, DEOK, DOM"
+    },
+    {
+      "id": "concept:load_zone_pjm",
+      "label": "Load Zone: PJM",
+      "file_type": "document",
+      "source_file": "Dataset/pjm_hourly_est.csv"
+    },
+    {
+      "id": "file:dataset_pjm_load_hourly_csv",
+      "label": "PJM_Load_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/PJM_Load_hourly.csv",
+      "description": "Dataset artifact; rows=32,896; columns=Datetime, PJM_Load_MW"
+    },
+    {
+      "id": "concept:load_zone_pjm_load",
+      "label": "Load Zone: PJM_LOAD",
+      "file_type": "document",
+      "source_file": "Dataset/PJM_Load_hourly.csv"
+    },
+    {
+      "id": "file:dataset_pjme_hourly_csv",
+      "label": "PJME_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/PJME_hourly.csv",
+      "description": "Dataset artifact; rows=145,366; columns=Datetime, PJME_MW"
+    },
+    {
+      "id": "concept:load_zone_pjme",
+      "label": "Load Zone: PJME",
+      "file_type": "document",
+      "source_file": "Dataset/PJME_hourly.csv"
+    },
+    {
+      "id": "file:dataset_pjmw_hourly_csv",
+      "label": "PJMW_hourly.csv",
+      "file_type": "document",
+      "source_file": "Dataset/PJMW_hourly.csv",
+      "description": "Dataset artifact; rows=143,206; columns=Datetime, PJMW_MW"
+    },
+    {
+      "id": "concept:load_zone_pjmw",
+      "label": "Load Zone: PJMW",
+      "file_type": "document",
+      "source_file": "Dataset/PJMW_hourly.csv"
+    },
+    {
+      "id": "file:report_draft_report1_docx",
+      "label": "Draft_Report1.docx",
+      "file_type": "document",
+      "source_file": "Report/Draft_Report1.docx",
+      "description": "Converted text sidecar: graphify-out/converted_docs/Draft_Report1.md."
+    },
+    {
+      "id": "file:report_final_project_report_docx",
+      "label": "Final_Project_Report.docx",
+      "file_type": "document",
+      "source_file": "Report/Final_Project_Report.docx",
+      "description": "Converted text sidecar: graphify-out/converted_docs/Final_Project_Report.md."
+    },
+    {
+      "id": "file:report_final_project_report_college_format_docx",
+      "label": "Final_Project_Report_College_Format.docx",
+      "file_type": "document",
+      "source_file": "Report/Final_Project_Report_College_Format.docx",
+      "description": "Converted text sidecar: graphify-out/converted_docs/Final_Project_Report_College_Format.md."
+    },
+    {
+      "id": "file:report_final_project_report_review_draft_docx",
+      "label": "Final_Project_Report_Review_Draft.docx",
+      "file_type": "document",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx",
+      "description": "Converted text sidecar: graphify-out/converted_docs/Final_Project_Report_Review_Draft.md."
+    },
+    {
+      "id": "file:report_final_project_report_submission_ready_docx",
+      "label": "Final_Project_Report_Submission_Ready.docx",
+      "file_type": "document",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx",
+      "description": "Converted text sidecar: graphify-out/converted_docs/Final_Project_Report_Submission_Ready.md."
+    },
+    {
+      "id": "file:report_final_project_report_html",
+      "label": "Final_Project_Report.html",
+      "file_type": "document",
+      "source_file": "Report/Final_Project_Report.html",
+      "description": "Converted text sidecar: graphify-out/converted_docs/Final_Project_Report.md."
+    },
+    {
+      "id": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "label": "final_comparison_0c8ed303.md",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "id": "concept:linear_regression_model",
+      "label": "Linear Regression Model",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:95_05_split",
+      "label": "95-05 Split",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "id": "concept:90_10_split",
+      "label": "90-10 Split",
+      "file_type": "document",
+      "source_file": "Result/split_90_9.png"
+    },
+    {
+      "id": "concept:70_30_split",
+      "label": "70-30 Split",
+      "file_type": "document",
+      "source_file": "Result/split_70_30.png"
+    },
+    {
+      "id": "concept:80_20_split",
+      "label": "80-20 Split",
+      "file_type": "document",
+      "source_file": "Result/split_80_19.png"
+    },
+    {
+      "id": "concept:random_forest_model",
+      "label": "Random Forest Model",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "concept:xgboost_model",
+      "label": "XGBoost Model",
+      "file_type": "document",
+      "source_file": "."
+    },
+    {
+      "id": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "label": "model_comparison_c6fd62b1.md",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "id": "concept:xgboost_5_features",
+      "label": "XGBoost 5_features",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "id": "concept:xgboost_9_features",
+      "label": "XGBoost 9_features",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "id": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "label": "pivot_mape_fb91a154.md",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "id": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "label": "pivot_rmse_b43f35dc.md",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "id": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "label": "xgb_pivot_f6caee49.md",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "id": "concept:xgboost_7_features",
+      "label": "XGBoost 7_features",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "id": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "label": "xgb_results_af3a5ff2.md",
+      "file_type": "document",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "id": "file:final_result_actual_vs_predicted_png",
+      "label": "actual_vs_predicted.png",
+      "file_type": "image",
+      "source_file": "Final_Result/actual_vs_predicted.png"
+    },
+    {
+      "id": "file:final_result_avg_rmse_bar_png",
+      "label": "avg_rmse_bar.png",
+      "file_type": "image",
+      "source_file": "Final_Result/avg_rmse_bar.png"
+    },
+    {
+      "id": "file:final_result_hourly_average_load_png",
+      "label": "hourly_average_load.png",
+      "file_type": "image",
+      "source_file": "Final_Result/hourly_average_load.png"
+    },
+    {
+      "id": "file:final_result_mape_comparison_png",
+      "label": "mape_comparison.png",
+      "file_type": "image",
+      "source_file": "Final_Result/mape_comparison.png"
+    },
+    {
+      "id": "file:final_result_monthly_average_load_png",
+      "label": "monthly_average_load.png",
+      "file_type": "image",
+      "source_file": "Final_Result/monthly_average_load.png"
+    },
+    {
+      "id": "file:final_result_residual_histogram_png",
+      "label": "residual_histogram.png",
+      "file_type": "image",
+      "source_file": "Final_Result/residual_histogram.png"
+    },
+    {
+      "id": "file:final_result_residual_plot_png",
+      "label": "residual_plot.png",
+      "file_type": "image",
+      "source_file": "Final_Result/residual_plot.png"
+    },
+    {
+      "id": "file:final_result_rf_feature_importance_png",
+      "label": "rf_feature_importance.png",
+      "file_type": "image",
+      "source_file": "Final_Result/rf_feature_importance.png"
+    },
+    {
+      "id": "file:final_result_rmse_comparison_png",
+      "label": "rmse_comparison.png",
+      "file_type": "image",
+      "source_file": "Final_Result/rmse_comparison.png"
+    },
+    {
+      "id": "file:final_result_weekday_average_load_png",
+      "label": "weekday_average_load.png",
+      "file_type": "image",
+      "source_file": "Final_Result/weekday_average_load.png"
+    },
+    {
+      "id": "file:final_result_xgb_feature_importance_png",
+      "label": "xgb_feature_importance.png",
+      "file_type": "image",
+      "source_file": "Final_Result/xgb_feature_importance.png"
+    },
+    {
+      "id": "file:result_avg_rmse_png",
+      "label": "avg_rmse.png",
+      "file_type": "image",
+      "source_file": "Result/avg_rmse.png"
+    },
+    {
+      "id": "file:result_energy_consumption_trend_png",
+      "label": "energy_consumption_trend.png",
+      "file_type": "image",
+      "source_file": "Result/energy_consumption_trend.png"
+    },
+    {
+      "id": "file:result_model_comparison_plot_png",
+      "label": "model_comparison_plot.png",
+      "file_type": "image",
+      "source_file": "Result/model_comparison_plot.png"
+    },
+    {
+      "id": "file:result_rf_1000_trees_prediction_png",
+      "label": "rf_1000_trees_prediction.png",
+      "file_type": "image",
+      "source_file": "Result/rf_1000_trees_prediction.png"
+    },
+    {
+      "id": "concept:model_result_visualization",
+      "label": "Model Result Visualization",
+      "file_type": "document",
+      "source_file": "Result/session5_rf_without_lags.png"
+    },
+    {
+      "id": "file:result_rf_300_trees_prediction_png",
+      "label": "rf_300_trees_prediction.png",
+      "file_type": "image",
+      "source_file": "Result/rf_300_trees_prediction.png"
+    },
+    {
+      "id": "file:result_rmse_gap_png",
+      "label": "rmse_gap.png",
+      "file_type": "image",
+      "source_file": "Result/rmse_gap.png"
+    },
+    {
+      "id": "file:result_rmse_vs_feature_count_png",
+      "label": "rmse_vs_feature_count.png",
+      "file_type": "image",
+      "source_file": "Result/rmse_vs_feature_count.png"
+    },
+    {
+      "id": "file:result_rmse_vs_split_png",
+      "label": "rmse_vs_split.png",
+      "file_type": "image",
+      "source_file": "Result/rmse_vs_split.png"
+    },
+    {
+      "id": "file:result_rmse_vs_trees_png",
+      "label": "rmse_vs_trees.png",
+      "file_type": "image",
+      "source_file": "Result/rmse_vs_trees.png"
+    },
+    {
+      "id": "file:result_session4_actual_vs_predicted_png",
+      "label": "session4_actual_vs_predicted.png",
+      "file_type": "image",
+      "source_file": "Result/session4_actual_vs_predicted.png"
+    },
+    {
+      "id": "file:result_session5_rf_with_lags_png",
+      "label": "session5_rf_with_lags.png",
+      "file_type": "image",
+      "source_file": "Result/session5_rf_with_lags.png"
+    },
+    {
+      "id": "file:result_session5_rf_without_lags_png",
+      "label": "session5_rf_without_lags.png",
+      "file_type": "image",
+      "source_file": "Result/session5_rf_without_lags.png"
+    },
+    {
+      "id": "file:result_session5_rmse_comparison_png",
+      "label": "session5_rmse_comparison.png",
+      "file_type": "image",
+      "source_file": "Result/session5_rmse_comparison.png"
+    },
+    {
+      "id": "file:result_split_70_30_png",
+      "label": "split_70_30.png",
+      "file_type": "image",
+      "source_file": "Result/split_70_30.png"
+    },
+    {
+      "id": "file:result_split_80_19_png",
+      "label": "split_80_19.png",
+      "file_type": "image",
+      "source_file": "Result/split_80_19.png"
+    },
+    {
+      "id": "file:result_split_90_9_png",
+      "label": "split_90_9.png",
+      "file_type": "image",
+      "source_file": "Result/split_90_9.png"
+    },
+    {
+      "id": "file:result_xgb_xgb_avg_rmse_png",
+      "label": "xgb_avg_rmse.png",
+      "file_type": "image",
+      "source_file": "Result_XGB/xgb_avg_rmse.png"
+    }
+  ],
+  "edges": [
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_draft_1_py",
+      "target": "draft_1_rmse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Draft_1.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L79",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L89",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L125",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L156",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L170",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L171",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_linear_model",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L184",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L206",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L207",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L228",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L238",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L249",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L288",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L289",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L330",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L331",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L348",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L378",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L391",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L392",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L409",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L410",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L463",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L464",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L470",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L471",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L472",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L473",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "energy_consumption_analysis_evaluate_split",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L492",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L531",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L537",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L538",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L539",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L540",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "energy_consumption_analysis_evaluate_split",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L568",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "energy_consumption_analysis_evaluate_trees",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L601",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L636",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L646",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L658",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "energy_consumption_analysis_plot_split",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L660",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L697",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L710",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_energy_consumption_analysis_py",
+      "target": "energy_consumption_analysis_save_split_graph",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\energy_consumption_analysis.py",
+      "source_location": "L712",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "sklearn_linear_model",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "xgboost",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "final_draft_rmse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_final_draft_py",
+      "target": "final_draft_mape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Final_Draft.py",
+      "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "target": "sklearn_ensemble",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_production_code_1_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\Production_code_1.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "xgboost",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "sklearn_metrics",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgboost_draft_py",
+      "target": "xgboost_draft_rmse",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGBoost_draft.py",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgvsrf_comp_py",
+      "target": "pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGvsRF_Comp.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "d_mini_project_graphify_out_notebook_code_xgvsrf_comp_py",
+      "target": "matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "D:\\Mini Project\\graphify-out\\notebook_code\\XGvsRF_Comp.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:data_ingestion",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:feature_engineering",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:model_training",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:model_comparison",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:forecast_accuracy",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:time_series_trend",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:error_distribution",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:rmse_gap",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:generalization_gap",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "concept:best_model_by_rmse",
+      "relation": "has_component",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.85
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:draft_1_ipynb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "file:graphify_out_notebook_code_draft_1_py",
+      "relation": "exported_as",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/notebook_code/Draft_1.py"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:random_forest_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:lag_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:calendar_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:train_test_split",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:rmse",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:python_library_matplotlib",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:python_library_numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:python_library_os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:python_library_pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "concept:python_library_sklearn",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:energy_consumption_analysis_ipynb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "file:graphify_out_notebook_code_energy_consumption_analysis_py",
+      "relation": "exported_as",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/notebook_code/energy_consumption_analysis.py"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:random_forest_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:linear_regression",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:lag_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:calendar_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:train_test_split",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:rmse",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:feature_importance",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_matplotlib_pyplot",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_sklearn_ensemble",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_sklearn_linear_model",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "concept:python_library_sklearn_metrics",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_draft_ipynb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "file:graphify_out_notebook_code_final_draft_py",
+      "relation": "exported_as",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/notebook_code/Final_Draft.py"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:random_forest_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:xgboost_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:linear_regression",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:lag_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:rolling_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:calendar_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:train_test_split",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:rmse",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:mape",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:residual_analysis",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:python_library_matplotlib",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:python_library_numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:python_library_os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:python_library_pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:python_library_sklearn",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "concept:python_library_xgboost",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:production_code_1_ipynb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "file:graphify_out_notebook_code_production_code_1_py",
+      "relation": "exported_as",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/notebook_code/Production_code_1.py"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:random_forest_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:lag_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:calendar_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:train_test_split",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:rmse",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:python_library_matplotlib",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:python_library_numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:python_library_os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:python_library_pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "concept:python_library_sklearn",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:xgboost_draft_ipynb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "file:graphify_out_notebook_code_xgboost_draft_py",
+      "relation": "exported_as",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/notebook_code/XGBoost_draft.py"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:xgboost_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:lag_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:rolling_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:calendar_features",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:train_test_split",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:rmse",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:python_library_matplotlib",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:python_library_numpy",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:python_library_os",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:python_library_pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:python_library_sklearn",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "concept:python_library_xgboost",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:xgvsrf_comp_ipynb",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "source": "file:xgvsrf_comp_ipynb",
+      "target": "file:graphify_out_notebook_code_xgvsrf_comp_py",
+      "relation": "exported_as",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/notebook_code/XGvsRF_Comp.py"
+    },
+    {
+      "source": "file:xgvsrf_comp_ipynb",
+      "target": "concept:random_forest_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "source": "file:xgvsrf_comp_ipynb",
+      "target": "concept:xgboost_regressor",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "source": "file:xgvsrf_comp_ipynb",
+      "target": "concept:rmse",
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "source": "file:xgvsrf_comp_ipynb",
+      "target": "concept:python_library_matplotlib",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "source": "file:xgvsrf_comp_ipynb",
+      "target": "concept:python_library_pandas",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "XGvsRF_Comp.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_aep_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/AEP_hourly.csv"
+    },
+    {
+      "source": "file:dataset_aep_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/AEP_hourly.csv"
+    },
+    {
+      "source": "file:dataset_aep_hourly_csv",
+      "target": "concept:load_zone_aep",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/AEP_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_comed_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/COMED_hourly.csv"
+    },
+    {
+      "source": "file:dataset_comed_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/COMED_hourly.csv"
+    },
+    {
+      "source": "file:dataset_comed_hourly_csv",
+      "target": "concept:load_zone_comed",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/COMED_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_dayton_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DAYTON_hourly.csv"
+    },
+    {
+      "source": "file:dataset_dayton_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DAYTON_hourly.csv"
+    },
+    {
+      "source": "file:dataset_dayton_hourly_csv",
+      "target": "concept:load_zone_dayton",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DAYTON_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_deok_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DEOK_hourly.csv"
+    },
+    {
+      "source": "file:dataset_deok_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DEOK_hourly.csv"
+    },
+    {
+      "source": "file:dataset_deok_hourly_csv",
+      "target": "concept:load_zone_deok",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DEOK_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_dom_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DOM_hourly.csv"
+    },
+    {
+      "source": "file:dataset_dom_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DOM_hourly.csv"
+    },
+    {
+      "source": "file:dataset_dom_hourly_csv",
+      "target": "concept:load_zone_dom",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DOM_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_duq_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DUQ_hourly.csv"
+    },
+    {
+      "source": "file:dataset_duq_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DUQ_hourly.csv"
+    },
+    {
+      "source": "file:dataset_duq_hourly_csv",
+      "target": "concept:load_zone_duq",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/DUQ_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_ekpc_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/EKPC_hourly.csv"
+    },
+    {
+      "source": "file:dataset_ekpc_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/EKPC_hourly.csv"
+    },
+    {
+      "source": "file:dataset_ekpc_hourly_csv",
+      "target": "concept:load_zone_ekpc",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/EKPC_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_est_hourly_paruqet",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/est_hourly.paruqet"
+    },
+    {
+      "source": "file:dataset_est_hourly_paruqet",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/est_hourly.paruqet"
+    },
+    {
+      "source": "file:dataset_est_hourly_paruqet",
+      "target": "concept:load_zone_est",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/est_hourly.paruqet"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_fe_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/FE_hourly.csv"
+    },
+    {
+      "source": "file:dataset_fe_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/FE_hourly.csv"
+    },
+    {
+      "source": "file:dataset_fe_hourly_csv",
+      "target": "concept:load_zone_fe",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/FE_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_ni_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/NI_hourly.csv"
+    },
+    {
+      "source": "file:dataset_ni_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/NI_hourly.csv"
+    },
+    {
+      "source": "file:dataset_ni_hourly_csv",
+      "target": "concept:load_zone_ni",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/NI_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_pjm_hourly_est_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/pjm_hourly_est.csv"
+    },
+    {
+      "source": "file:dataset_pjm_hourly_est_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/pjm_hourly_est.csv"
+    },
+    {
+      "source": "file:dataset_pjm_hourly_est_csv",
+      "target": "concept:load_zone_pjm",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/pjm_hourly_est.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_pjm_load_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJM_Load_hourly.csv"
+    },
+    {
+      "source": "file:dataset_pjm_load_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJM_Load_hourly.csv"
+    },
+    {
+      "source": "file:dataset_pjm_load_hourly_csv",
+      "target": "concept:load_zone_pjm_load",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJM_Load_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_pjme_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJME_hourly.csv"
+    },
+    {
+      "source": "file:dataset_pjme_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJME_hourly.csv"
+    },
+    {
+      "source": "file:dataset_pjme_hourly_csv",
+      "target": "concept:load_zone_pjme",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJME_hourly.csv"
+    },
+    {
+      "source": "file:draft_1_ipynb",
+      "target": "file:dataset_pjme_hourly_csv",
+      "relation": "reads",
+      "confidence": "EXTRACTED",
+      "source_file": "Draft_1.ipynb"
+    },
+    {
+      "source": "file:energy_consumption_analysis_ipynb",
+      "target": "file:dataset_pjme_hourly_csv",
+      "relation": "reads",
+      "confidence": "EXTRACTED",
+      "source_file": "energy_consumption_analysis.ipynb"
+    },
+    {
+      "source": "file:final_draft_ipynb",
+      "target": "file:dataset_pjme_hourly_csv",
+      "relation": "reads",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Draft.ipynb"
+    },
+    {
+      "source": "file:production_code_1_ipynb",
+      "target": "file:dataset_pjme_hourly_csv",
+      "relation": "reads",
+      "confidence": "EXTRACTED",
+      "source_file": "Production_code_1.ipynb"
+    },
+    {
+      "source": "file:xgboost_draft_ipynb",
+      "target": "file:dataset_pjme_hourly_csv",
+      "relation": "reads",
+      "confidence": "EXTRACTED",
+      "source_file": "XGBoost_draft.ipynb"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:dataset_pjmw_hourly_csv",
+      "relation": "uses_dataset",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJMW_hourly.csv"
+    },
+    {
+      "source": "file:dataset_pjmw_hourly_csv",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJMW_hourly.csv"
+    },
+    {
+      "source": "file:dataset_pjmw_hourly_csv",
+      "target": "concept:load_zone_pjmw",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "Dataset/PJMW_hourly.csv"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:report_draft_report1_docx",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:random_forest_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:xgboost_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:linear_regression",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:lag_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:rolling_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:calendar_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:rmse",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:mape",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:residual_analysis",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:feature_importance",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "file:report_draft_report1_docx",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Draft_Report1.docx"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:report_final_project_report_docx",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:random_forest_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:xgboost_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:linear_regression",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:lag_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:rolling_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:calendar_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:train_test_split",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:rmse",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:mape",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:residual_analysis",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:feature_importance",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "file:report_final_project_report_docx",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.docx"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:report_final_project_report_college_format_docx",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:random_forest_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:xgboost_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:linear_regression",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:lag_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:rolling_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:calendar_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:train_test_split",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:rmse",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:mape",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:residual_analysis",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:feature_importance",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "file:report_final_project_report_college_format_docx",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_College_Format.docx"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:report_final_project_report_review_draft_docx",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:random_forest_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:xgboost_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:linear_regression",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:lag_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:rolling_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:calendar_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:train_test_split",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:rmse",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:mape",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:residual_analysis",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:feature_importance",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "file:report_final_project_report_review_draft_docx",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Review_Draft.docx"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:report_final_project_report_submission_ready_docx",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:random_forest_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:xgboost_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:linear_regression",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:lag_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:rolling_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:calendar_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:train_test_split",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:rmse",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:mape",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:residual_analysis",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:feature_importance",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "file:report_final_project_report_submission_ready_docx",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report_Submission_Ready.docx"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:report_final_project_report_html",
+      "relation": "documents",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:pjm_load_forecasting",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:random_forest_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:xgboost_regressor",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:linear_regression",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:lag_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:rolling_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:calendar_features",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:train_test_split",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:rmse",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:mape",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:residual_analysis",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:feature_importance",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "file:report_final_project_report_html",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "discusses",
+      "confidence": "EXTRACTED",
+      "source_file": "Report/Final_Project_Report.html"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "relation": "contains_result_table",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:random_forest_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:xgboost_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:linear_regression",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:train_test_split",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:rmse",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:mape",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:linear_regression_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:95_05_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:90_10_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:70_30_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:80_20_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:random_forest_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "file:graphify_out_converted_final_comparison_0c8ed303_md",
+      "target": "concept:xgboost_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "relation": "contains_result_table",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:random_forest_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:xgboost_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:train_test_split",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:rmse",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:random_forest_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:95_05_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:xgboost_5_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:xgboost_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:90_10_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "file:graphify_out_converted_model_comparison_c6fd62b1_md",
+      "target": "concept:xgboost_9_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/model_comparison_c6fd62b1.md"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "relation": "contains_result_table",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:random_forest_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:xgboost_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:linear_regression",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:train_test_split",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:mape",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:linear_regression_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:random_forest_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_mape_fb91a154_md",
+      "target": "concept:xgboost_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_mape_fb91a154.md"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "relation": "contains_result_table",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:random_forest_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:xgboost_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:linear_regression",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:train_test_split",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:rmse",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:linear_regression_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:random_forest_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "file:graphify_out_converted_pivot_rmse_b43f35dc_md",
+      "target": "concept:xgboost_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/pivot_rmse_b43f35dc.md"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "relation": "contains_result_table",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "target": "concept:xgboost_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "target": "concept:train_test_split",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "target": "concept:xgboost_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "target": "concept:xgboost_5_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "target": "concept:xgboost_7_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_pivot_f6caee49_md",
+      "target": "concept:xgboost_9_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_pivot_f6caee49.md"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "relation": "contains_result_table",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:xgboost_regressor",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:train_test_split",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:rmse",
+      "relation": "summarizes",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:xgboost_model",
+      "relation": "reports_model",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:90_10_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:xgboost_9_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:80_20_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:95_05_split",
+      "relation": "reports_split",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:xgboost_5_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "file:graphify_out_converted_xgb_results_af3a5ff2_md",
+      "target": "concept:xgboost_7_features",
+      "relation": "reports_feature_set",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/xgb_results_af3a5ff2.md"
+    },
+    {
+      "source": "concept:random_forest_model",
+      "target": "concept:best_model_by_rmse",
+      "relation": "achieves",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md",
+      "note": "Average RMSE 430.46"
+    },
+    {
+      "source": "concept:random_forest_model",
+      "target": "concept:linear_regression_model",
+      "relation": "outperforms_by_lower_rmse",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "concept:random_forest_model",
+      "target": "concept:xgboost_model",
+      "relation": "outperforms_by_lower_rmse",
+      "confidence": "EXTRACTED",
+      "source_file": "graphify-out/converted/final_comparison_0c8ed303.md"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_actual_vs_predicted_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/actual_vs_predicted.png"
+    },
+    {
+      "source": "file:final_result_actual_vs_predicted_png",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/actual_vs_predicted.png"
+    },
+    {
+      "source": "file:final_result_actual_vs_predicted_png",
+      "target": "concept:forecast_accuracy",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/actual_vs_predicted.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_avg_rmse_bar_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/avg_rmse_bar.png"
+    },
+    {
+      "source": "file:final_result_avg_rmse_bar_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/avg_rmse_bar.png"
+    },
+    {
+      "source": "file:final_result_avg_rmse_bar_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/avg_rmse_bar.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_hourly_average_load_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/hourly_average_load.png"
+    },
+    {
+      "source": "file:final_result_hourly_average_load_png",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/hourly_average_load.png"
+    },
+    {
+      "source": "file:final_result_hourly_average_load_png",
+      "target": "concept:calendar_features",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/hourly_average_load.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_mape_comparison_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/mape_comparison.png"
+    },
+    {
+      "source": "file:final_result_mape_comparison_png",
+      "target": "concept:mape",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/mape_comparison.png"
+    },
+    {
+      "source": "file:final_result_mape_comparison_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/mape_comparison.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_monthly_average_load_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/monthly_average_load.png"
+    },
+    {
+      "source": "file:final_result_monthly_average_load_png",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/monthly_average_load.png"
+    },
+    {
+      "source": "file:final_result_monthly_average_load_png",
+      "target": "concept:calendar_features",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/monthly_average_load.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_residual_histogram_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/residual_histogram.png"
+    },
+    {
+      "source": "file:final_result_residual_histogram_png",
+      "target": "concept:residual_analysis",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/residual_histogram.png"
+    },
+    {
+      "source": "file:final_result_residual_histogram_png",
+      "target": "concept:error_distribution",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/residual_histogram.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_residual_plot_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/residual_plot.png"
+    },
+    {
+      "source": "file:final_result_residual_plot_png",
+      "target": "concept:residual_analysis",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/residual_plot.png"
+    },
+    {
+      "source": "file:final_result_residual_plot_png",
+      "target": "concept:forecast_accuracy",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/residual_plot.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_rf_feature_importance_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/rf_feature_importance.png"
+    },
+    {
+      "source": "file:final_result_rf_feature_importance_png",
+      "target": "concept:random_forest_regressor",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/rf_feature_importance.png"
+    },
+    {
+      "source": "file:final_result_rf_feature_importance_png",
+      "target": "concept:feature_importance",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/rf_feature_importance.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_rmse_comparison_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/rmse_comparison.png"
+    },
+    {
+      "source": "file:final_result_rmse_comparison_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/rmse_comparison.png"
+    },
+    {
+      "source": "file:final_result_rmse_comparison_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/rmse_comparison.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_weekday_average_load_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/weekday_average_load.png"
+    },
+    {
+      "source": "file:final_result_weekday_average_load_png",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/weekday_average_load.png"
+    },
+    {
+      "source": "file:final_result_weekday_average_load_png",
+      "target": "concept:calendar_features",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/weekday_average_load.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:final_result_xgb_feature_importance_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/xgb_feature_importance.png"
+    },
+    {
+      "source": "file:final_result_xgb_feature_importance_png",
+      "target": "concept:xgboost_regressor",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/xgb_feature_importance.png"
+    },
+    {
+      "source": "file:final_result_xgb_feature_importance_png",
+      "target": "concept:feature_importance",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Final_Result/xgb_feature_importance.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_avg_rmse_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/avg_rmse.png"
+    },
+    {
+      "source": "file:result_avg_rmse_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/avg_rmse.png"
+    },
+    {
+      "source": "file:result_avg_rmse_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/avg_rmse.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_energy_consumption_trend_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/energy_consumption_trend.png"
+    },
+    {
+      "source": "file:result_energy_consumption_trend_png",
+      "target": "concept:hourly_energy_consumption_data",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/energy_consumption_trend.png"
+    },
+    {
+      "source": "file:result_energy_consumption_trend_png",
+      "target": "concept:time_series_trend",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/energy_consumption_trend.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_model_comparison_plot_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/model_comparison_plot.png"
+    },
+    {
+      "source": "file:result_model_comparison_plot_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/model_comparison_plot.png"
+    },
+    {
+      "source": "file:result_model_comparison_plot_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/model_comparison_plot.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_rf_1000_trees_prediction_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rf_1000_trees_prediction.png"
+    },
+    {
+      "source": "file:result_rf_1000_trees_prediction_png",
+      "target": "concept:model_result_visualization",
+      "relation": "visualizes",
+      "confidence": "INFERRED",
+      "source_file": "Result/rf_1000_trees_prediction.png",
+      "confidence_score": 0.7
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_rf_300_trees_prediction_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rf_300_trees_prediction.png"
+    },
+    {
+      "source": "file:result_rf_300_trees_prediction_png",
+      "target": "concept:model_result_visualization",
+      "relation": "visualizes",
+      "confidence": "INFERRED",
+      "source_file": "Result/rf_300_trees_prediction.png",
+      "confidence_score": 0.7
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_rmse_gap_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_gap.png"
+    },
+    {
+      "source": "file:result_rmse_gap_png",
+      "target": "concept:rmse_gap",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_gap.png"
+    },
+    {
+      "source": "file:result_rmse_gap_png",
+      "target": "concept:generalization_gap",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_gap.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_rmse_vs_feature_count_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_feature_count.png"
+    },
+    {
+      "source": "file:result_rmse_vs_feature_count_png",
+      "target": "concept:feature_engineering",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_feature_count.png"
+    },
+    {
+      "source": "file:result_rmse_vs_feature_count_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_feature_count.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_rmse_vs_split_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_split.png"
+    },
+    {
+      "source": "file:result_rmse_vs_split_png",
+      "target": "concept:train_test_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_split.png"
+    },
+    {
+      "source": "file:result_rmse_vs_split_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_split.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_rmse_vs_trees_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_trees.png"
+    },
+    {
+      "source": "file:result_rmse_vs_trees_png",
+      "target": "concept:random_forest_regressor",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_trees.png"
+    },
+    {
+      "source": "file:result_rmse_vs_trees_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/rmse_vs_trees.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_session4_actual_vs_predicted_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session4_actual_vs_predicted.png"
+    },
+    {
+      "source": "file:result_session4_actual_vs_predicted_png",
+      "target": "concept:actual_vs_predicted_load",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session4_actual_vs_predicted.png"
+    },
+    {
+      "source": "file:result_session4_actual_vs_predicted_png",
+      "target": "concept:forecast_accuracy",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session4_actual_vs_predicted.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_session5_rf_with_lags_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session5_rf_with_lags.png"
+    },
+    {
+      "source": "file:result_session5_rf_with_lags_png",
+      "target": "concept:model_result_visualization",
+      "relation": "visualizes",
+      "confidence": "INFERRED",
+      "source_file": "Result/session5_rf_with_lags.png",
+      "confidence_score": 0.7
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_session5_rf_without_lags_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session5_rf_without_lags.png"
+    },
+    {
+      "source": "file:result_session5_rf_without_lags_png",
+      "target": "concept:model_result_visualization",
+      "relation": "visualizes",
+      "confidence": "INFERRED",
+      "source_file": "Result/session5_rf_without_lags.png",
+      "confidence_score": 0.7
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_session5_rmse_comparison_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session5_rmse_comparison.png"
+    },
+    {
+      "source": "file:result_session5_rmse_comparison_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session5_rmse_comparison.png"
+    },
+    {
+      "source": "file:result_session5_rmse_comparison_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/session5_rmse_comparison.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_split_70_30_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_70_30.png"
+    },
+    {
+      "source": "file:result_split_70_30_png",
+      "target": "concept:train_test_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_70_30.png"
+    },
+    {
+      "source": "file:result_split_70_30_png",
+      "target": "concept:70_30_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_70_30.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_split_80_19_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_80_19.png"
+    },
+    {
+      "source": "file:result_split_80_19_png",
+      "target": "concept:train_test_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_80_19.png"
+    },
+    {
+      "source": "file:result_split_80_19_png",
+      "target": "concept:80_20_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_80_19.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_split_90_9_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_90_9.png"
+    },
+    {
+      "source": "file:result_split_90_9_png",
+      "target": "concept:train_test_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_90_9.png"
+    },
+    {
+      "source": "file:result_split_90_9_png",
+      "target": "concept:90_10_split",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result/split_90_9.png"
+    },
+    {
+      "source": "concept:energy_consumption_forecasting_project",
+      "target": "file:result_xgb_xgb_avg_rmse_png",
+      "relation": "has_visual_artifact",
+      "confidence": "EXTRACTED",
+      "source_file": "Result_XGB/xgb_avg_rmse.png"
+    },
+    {
+      "source": "file:result_xgb_xgb_avg_rmse_png",
+      "target": "concept:rmse",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result_XGB/xgb_avg_rmse.png"
+    },
+    {
+      "source": "file:result_xgb_xgb_avg_rmse_png",
+      "target": "concept:model_comparison",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result_XGB/xgb_avg_rmse.png"
+    },
+    {
+      "source": "file:result_xgb_xgb_avg_rmse_png",
+      "target": "concept:xgboost_regressor",
+      "relation": "visualizes",
+      "confidence": "EXTRACTED",
+      "source_file": "Result_XGB/xgb_avg_rmse.png"
+    },
+    {
+      "source": "concept:lag_features",
+      "target": "concept:feature_engineering",
+      "relation": "is_part_of",
+      "confidence": "EXTRACTED",
+      "source_file": "."
+    },
+    {
+      "source": "concept:rolling_features",
+      "target": "concept:feature_engineering",
+      "relation": "is_part_of",
+      "confidence": "EXTRACTED",
+      "source_file": "."
+    },
+    {
+      "source": "concept:calendar_features",
+      "target": "concept:feature_engineering",
+      "relation": "is_part_of",
+      "confidence": "EXTRACTED",
+      "source_file": "."
+    },
+    {
+      "source": "concept:rmse",
+      "target": "concept:forecast_accuracy",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "."
+    },
+    {
+      "source": "concept:mape",
+      "target": "concept:forecast_accuracy",
+      "relation": "measures",
+      "confidence": "EXTRACTED",
+      "source_file": "."
+    },
+    {
+      "source": "concept:residual_analysis",
+      "target": "concept:error_distribution",
+      "relation": "analyzes",
+      "confidence": "EXTRACTED",
+      "source_file": "."
+    },
+    {
+      "source": "concept:xgboost_regressor",
+      "target": "concept:xgboost_model",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.9
+    },
+    {
+      "source": "concept:random_forest_regressor",
+      "target": "concept:random_forest_model",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.9
+    },
+    {
+      "source": "concept:linear_regression",
+      "target": "concept:linear_regression_model",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "source_file": ".",
+      "confidence_score": 0.9
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "hyperedge:model_comparison",
+      "label": "Model Comparison Workflow",
+      "nodes": [
+        "Random Forest Model",
+        "XGBoost Model",
+        "Linear Regression Model",
+        "RMSE",
+        "MAPE"
+      ],
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95
+    },
+    {
+      "id": "hyperedge:feature_engineering",
+      "label": "Time Series Feature Engineering",
+      "nodes": [
+        "Lag Features",
+        "Rolling Features",
+        "Calendar Features",
+        "Hourly Energy Consumption Data"
+      ],
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9
+    },
+    {
+      "id": "hyperedge:evaluation_artifacts",
+      "label": "Evaluation Artifact Set",
+      "nodes": [
+        "Actual vs Predicted Load",
+        "Residual Analysis",
+        "RMSE",
+        "MAPE",
+        "Feature Importance"
+      ],
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

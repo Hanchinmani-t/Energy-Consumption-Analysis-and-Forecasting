@@ -1,0 +1,62 @@
+{
+  "files": {
+    "code": [
+      "graphify-out/notebook_code/Draft_1.py",
+      "graphify-out/notebook_code/energy_consumption_analysis.py",
+      "graphify-out/notebook_code/Final_Draft.py",
+      "graphify-out/notebook_code/Production_code_1.py",
+      "graphify-out/notebook_code/XGBoost_draft.py",
+      "graphify-out/notebook_code/XGvsRF_Comp.py"
+    ],
+    "document": [
+      "graphify-out/converted_docs/Draft_Report1.md",
+      "graphify-out/converted_docs/Final_Project_Report.md",
+      "graphify-out/converted_docs/Final_Project_Report_College_Format.md",
+      "graphify-out/converted_docs/Final_Project_Report_Review_Draft.md",
+      "graphify-out/converted_docs/Final_Project_Report_Submission_Ready.md",
+      "graphify-out/converted_docs/Final_Project_Report.md",
+      "graphify-out/converted/final_comparison_0c8ed303.md",
+      "graphify-out/converted/model_comparison_c6fd62b1.md",
+      "graphify-out/converted/pivot_mape_fb91a154.md",
+      "graphify-out/converted/pivot_rmse_b43f35dc.md",
+      "graphify-out/converted/xgb_pivot_f6caee49.md",
+      "graphify-out/converted/xgb_results_af3a5ff2.md"
+    ],
+    "paper": [
+      "Report/sample report.pdf"
+    ],
+    "image": [
+      "Final_Result/actual_vs_predicted.png",
+      "Final_Result/avg_rmse_bar.png",
+      "Final_Result/hourly_average_load.png",
+      "Final_Result/mape_comparison.png",
+      "Final_Result/monthly_average_load.png",
+      "Final_Result/residual_histogram.png",
+      "Final_Result/residual_plot.png",
+      "Final_Result/rf_feature_importance.png",
+      "Final_Result/rmse_comparison.png",
+      "Final_Result/weekday_average_load.png",
+      "Final_Result/xgb_feature_importance.png",
+      "Result/avg_rmse.png",
+      "Result/energy_consumption_trend.png",
+      "Result/model_comparison_plot.png",
+      "Result/rf_1000_trees_prediction.png",
+      "Result/rf_300_trees_prediction.png",
+      "Result/rmse_gap.png",
+      "Result/rmse_vs_feature_count.png",
+      "Result/rmse_vs_split.png",
+      "Result/rmse_vs_trees.png",
+      "Result/session4_actual_vs_predicted.png",
+      "Result/session5_rf_without_lags.png",
+      "Result/session5_rf_with_lags.png",
+      "Result/session5_rmse_comparison.png",
+      "Result/split_70_30.png",
+      "Result/split_80_19.png",
+      "Result/split_90_9.png",
+      "Result_XGB/xgb_avg_rmse.png"
+    ]
+  },
+  "total_files": 61,
+  "total_words": 50896,
+  "warning": null
+}

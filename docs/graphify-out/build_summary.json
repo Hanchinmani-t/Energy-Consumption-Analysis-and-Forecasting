@@ -1,0 +1,14 @@
+{
+  "notebooks_exported": 6,
+  "reports_converted": 6,
+  "code_sidecars": 6,
+  "nodes": 140,
+  "edges": 399,
+  "communities": 11,
+  "outputs": {
+    "graph_json": "graphify-out/graph.json",
+    "graph_html": "graphify-out/graph.html",
+    "report": "graphify-out/GRAPH_REPORT.md",
+    "wiki": "graphify-out/wiki"
+  }
+}
